@@ -1,0 +1,36 @@
+/*
+ * Please refer to the LICENSE file in the root directory of the project.
+ * https://github.com/kubesphere/console/blob/master/LICENSE
+ */
+
+html {
+  background-color: #eff4f9;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+@keyframes loading {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loadBox {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pageLoading {
+  height: 32px;
+  animation: loading 1.2s linear infinite;
+}

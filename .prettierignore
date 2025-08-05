@@ -1,0 +1,11 @@
+.git/
+.history/
+**/node_modules/
+**/dist/
+**/v3dist/
+**/*.tsbuildinfo
+packages/*/lib/
+packages/*/esm/
+packages/*/cjs/
+yarn.lock
+package-lock.json
